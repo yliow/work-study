@@ -75,7 +75,6 @@ for chap in chap_list:
     chapter_name = chaptex_intro[0][chap_lead:chap_end]
     chaptex_intro[0] = "\\mychapter{%s}{%s}{%s}\n" % (num[0], num[1], chapter_name)
 
-    print("***************************************\n***************************************\n***************************************\n", chap_lead, chap_end, chaptex_intro[0], chapter_name, "***************************************\n***************************************\n***************************************\n")
     #update sections to keep ordering correct, remove first section
     sections = sections[1:]
 

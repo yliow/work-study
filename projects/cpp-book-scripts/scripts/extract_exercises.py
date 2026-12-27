@@ -95,7 +95,6 @@ for chap in chap_list:
       n = n.readlines()
       
       for line in n:
-
         if begin in line:
           flag = True
           
